@@ -1354,4 +1354,1360 @@
     updateBagUI();
   </script>
 </body>
+</html><!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KHUSHI MAKEOVER | Luxury Bridal Studio & Salon — Ahmedabad</title>
+  <meta name="description" content="Where Beauty Meets Elegance. Luxury Bridal Makeup, Korean Glass Skin, Airbrush & HD Makeup, Pre-Bridal Packages & Full Salon Services by Khushi Patel in South Bopal, Ahmedabad." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            noir: '#181112',
+            velvet: '#231719',
+            ivory: '#FBF7F4',
+            silk: '#F4ECE6',
+            terracotta: '#9E4B3B',
+            rosegold: '#C88D74',
+            champagne: '#E5C6B3',
+            espresso: '#3B282A',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    html, body {
+      max-width: 100%;
+      width: 100%;
+      overflow-x: hidden;
+      background-color: #FBF7F4;
+      color: #181112;
+      margin: 0;
+      padding: 0;
+    }
+    main, section, header, footer {
+      max-width: 100vw;
+      overflow-x: clip;
+    }
+
+    /* Editorial Gold Highlight & Accents */
+    .gold-highlight {
+      background: linear-gradient(120deg, rgba(200, 141, 116, 0.22) 0%, rgba(158, 75, 59, 0.14) 100%);
+      border-bottom: 2px solid #C88D74;
+      padding: 0 0.35rem;
+      border-radius: 4px;
+    }
+    .heading-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.38rem 1rem;
+      border-radius: 9999px;
+      background: linear-gradient(90deg, rgba(158,75,59,0.12), rgba(200,141,116,0.18));
+      border: 1px solid rgba(200, 141, 116, 0.45);
+      color: #9E4B3B;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+    }
+    .heading-pill-dark {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.38rem 1rem;
+      border-radius: 9999px;
+      background: rgba(200, 141, 116, 0.16);
+      border: 1px solid rgba(200, 141, 116, 0.5);
+      color: #E5C6B3;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+    }
+
+    /* Nav link animated underline */
+    .nav-item {
+      position: relative;
+      white-space: nowrap;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      padding: 0.35rem 0.15rem;
+      transition: color 0.25s ease;
+    }
+    .nav-item::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 2px;
+      background: linear-gradient(90deg, #9E4B3B, #C88D74);
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.3s ease;
+    }
+    .nav-item:hover {
+      color: #9E4B3B;
+    }
+    .nav-item:hover::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    @keyframes slowZoom {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+    .animate-kenburns {
+      animation: slowZoom 20s ease-in-out infinite;
+    }
+    .glass-nav {
+      background: rgba(251, 247, 244, 0.94);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #9E4B3B 0%, #C88D74 50%, #8A3D2E 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .card-hover {
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.32s ease, border-color 0.32s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 38px -12px rgba(24, 17, 18, 0.12);
+    }
+
+    /* 15-Photo Architectural Mosaic Grid */
+    .mosaic-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-auto-rows: 170px;
+      gap: 0.75rem;
+    }
+    @media (min-width: 768px) {
+      .mosaic-grid {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        grid-auto-rows: 175px;
+        gap: 0.9rem;
+      }
+      .tile-1  { grid-column: span 2; grid-row: span 2; }
+      .tile-2  { grid-column: span 2; grid-row: span 1; }
+      .tile-3  { grid-column: span 2; grid-row: span 2; }
+      .tile-4  { grid-column: span 2; grid-row: span 2; }
+      .tile-5  { grid-column: span 2; grid-row: span 1; }
+      .tile-6  { grid-column: span 2; grid-row: span 1; }
+      .tile-7  { grid-column: span 3; grid-row: span 2; }
+      .tile-8  { grid-column: span 3; grid-row: span 2; }
+      .tile-9  { grid-column: span 2; grid-row: span 1; }
+      .tile-10 { grid-column: span 2; grid-row: span 2; }
+      .tile-11 { grid-column: span 2; grid-row: span 1; }
+      .tile-12 { grid-column: span 2; grid-row: span 1; }
+      .tile-13 { grid-column: span 2; grid-row: span 1; }
+      .tile-14 { grid-column: span 3; grid-row: span 1; }
+      .tile-15 { grid-column: span 3; grid-row: span 1; }
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-terracotta selection:text-white">
+
+  <!-- TOP LUXURY ANNOUNCEMENT BAR -->
+  <div class="bg-noir text-champagne text-[11px] sm:text-xs tracking-[0.16em] uppercase py-2.5 px-3 text-center border-b border-rosegold/30">
+    <span>South Bopal, Ahmedabad • Bridal Bookings Open 2026 • </span>
+    <a href="https://wa.me/919870085600?text=Hello%20Khushi%20Makeover!%20I%20would%20like%20to%20inquire%20about%20Bridal%20%26%20Salon%20appointments." target="_blank" rel="noopener" class="underline decoration-rosegold text-white font-semibold hover:text-champagne transition">
+      WhatsApp +91 98700 85600
+    </a>
+  </div>
+
+  <!-- STICKY SINGLE-LINE HEADER NAVIGATION -->
+  <header class="sticky top-0 z-40 glass-nav border-b border-rosegold/30 shadow-sm">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 h-20 flex items-center justify-between gap-2">
+      <!-- Brand Logo + Wordmark -->
+      <a href="#home" class="flex items-center gap-2.5 shrink-0 group">
+        <div class="w-11 h-11 rounded-full bg-silk border-2 border-terracotta/40 flex items-center justify-center shadow-sm group-hover:border-terracotta transition">
+          <svg viewBox="0 0 120 120" class="w-8 h-8 text-terracotta" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="60" cy="60" r="54" stroke="currentColor" stroke-width="3.5"/>
+            <path d="M24 38L28 54H34L38 38H24Z" fill="currentColor" opacity="0.85"/>
+            <rect x="29.5" y="54" width="3" height="26" rx="1.5" fill="currentColor"/>
+            <path d="M40 34V84M40 60L62 36M47 53L68 82C74 90 86 92 98 85" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M66 82V42L81 66L96 42V82" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M98 30L103 24L106 27L101 33L98 30Z" fill="currentColor"/>
+          </svg>
+        </div>
+        <div class="whitespace-nowrap">
+          <span class="font-serif text-lg sm:text-xl font-bold tracking-[0.14em] text-noir block leading-none">KHUSHI MAKEOVER</span>
+          <span class="text-[9px] tracking-[0.26em] uppercase text-terracotta font-semibold block mt-1">Bridal Studio &amp; Salon</span>
+        </div>
+      </a>
+
+      <!-- Single-Line Desktop Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center flex-nowrap gap-5 xl:gap-7 text-[14px] text-espresso">
+        <a href="#about" class="nav-item">About</a>
+        <a href="#bridal" class="nav-item">Bridal</a>
+        <a href="#pre-bridal" class="nav-item">Pre-Bridal</a>
+        <a href="#salon" class="nav-item">Salon</a>
+        <a href="#lookbook" class="nav-item">Lookbook</a>
+        <a href="#reviews" class="nav-item">Reviews</a>
+        <a href="#contact" class="nav-item">Contact</a>
+      </nav>
+
+      <!-- Action Buttons (Single-line locked) -->
+      <div class="flex items-center flex-nowrap gap-2 sm:gap-3 shrink-0">
+        <button onclick="toggleBag()" class="relative inline-flex items-center gap-1.5 px-3 py-2 rounded-full border-2 border-terracotta/40 bg-white text-xs sm:text-sm font-semibold text-noir hover:border-terracotta transition whitespace-nowrap">
+          <svg class="w-4 h-4 text-terracotta shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+          <span>Bag</span>
+          <span id="bag-count" class="w-5 h-5 rounded-full bg-terracotta text-white text-[11px] font-bold flex items-center justify-center">0</span>
+        </button>
+
+        <a href="https://wa.me/919870085600?text=Hello%20Khushi%20Makeover!%20I%20want%20to%20book%20a%20Bridal%20%2F%20Salon%20consultation." target="_blank" rel="noopener" class="hidden sm:inline-flex items-center gap-1.5 bg-noir text-white text-xs font-bold tracking-[0.14em] uppercase px-4 py-2.5 rounded-full hover:bg-terracotta transition shadow-md whitespace-nowrap">
+          <span>Book Now</span>
+        </a>
+
+        <button onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-lg text-noir hover:bg-silk shrink-0" aria-label="Open Menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-ivory border-t border-rosegold/25 px-6 py-5 space-y-3 text-sm font-semibold">
+      <a href="#about" onclick="toggleMobileMenu()" class="block py-1.5 text-espresso hover:text-terracotta">About Khushi</a>
+      <a href="#bridal" onclick="toggleMobileMenu()" class="block py-1.5 text-espresso hover:text-terracotta">Bridal &amp; Sider Packages</a>
+      <a href="#pre-bridal" onclick="toggleMobileMenu()" class="block py-1.5 text-espresso hover:text-terracotta">Pre-Bridal Rituals</a>
+      <a href="#salon" onclick="toggleMobileMenu()" class="block py-1.5 text-espresso hover:text-terracotta">Complete Salon Menu</a>
+      <a href="#lookbook" onclick="toggleMobileMenu()" class="block py-1.5 text-espresso hover:text-terracotta">Bridal Lookbook (15 Looks)</a>
+      <a href="#reviews" onclick="toggleMobileMenu()" class="block py-1.5 text-espresso hover:text-terracotta">Bride Reviews</a>
+      <a href="#contact" onclick="toggleMobileMenu()" class="block py-1.5 text-espresso hover:text-terracotta">Contact &amp; Location</a>
+      <a href="https://wa.me/919870085600?text=Hello%20Khushi%20Makeover!%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="block text-center bg-terracotta text-white py-3 rounded-full tracking-wider uppercase text-xs font-bold mt-2">WhatsApp Book (+91 98700 85600)</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="home" class="relative pt-10 pb-16 lg:pt-14 lg:pb-24 bg-gradient-to-b from-silk/80 via-ivory to-ivory">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <!-- Left Copy -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="heading-pill">
+            <span class="w-2 h-2 rounded-full bg-terracotta"></span>
+            <span>South Bopal, Ahmedabad • Luxury Bridal Studio</span>
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-6xl lg:text-[66px] font-bold text-noir leading-[1.06] tracking-tight">
+            Where Beauty <br/>
+            <span class="italic font-semibold gold-gradient-text">Meets Elegance</span>
+          </h1>
+
+          <p class="text-xs sm:text-sm tracking-[0.28em] uppercase text-terracotta font-bold">
+            Makeup • Hair • Skin • Nails
+          </p>
+
+          <p class="text-espresso/85 text-base sm:text-lg max-w-xl leading-relaxed font-normal">
+            We believe every woman deserves to feel <strong class="text-noir font-semibold gold-highlight">Beautiful, Confident and Unforgettable</strong>. Specialists in Luxury Bridal Makeup, Korean Glass Skin, Airbrush, HD Makeup, Hairstyling &amp; Complete Bridal Transformations.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3.5 pt-1">
+            <a href="#bridal" class="bg-noir text-white text-xs sm:text-sm font-bold tracking-[0.16em] uppercase px-7 py-4 rounded-full hover:bg-terracotta transition shadow-lg">
+              Explore Bridal Packages
+            </a>
+            <a href="https://wa.me/919870085600?text=Hello%20Khushi%20Makeover!%20I%20would%20like%20to%20book%20a%20Bridal%20%2F%20Salon%20appointment." target="_blank" rel="noopener" class="inline-flex items-center gap-2.5 bg-white border-2 border-terracotta/40 text-noir text-xs sm:text-sm font-bold px-6 py-3.5 rounded-full hover:border-terracotta hover:bg-silk/40 transition shadow-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+              <span>WhatsApp: +91 98700 85600</span>
+            </a>
+          </div>
+
+          <!-- Highlight Metrics -->
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-rosegold/30 max-w-xl">
+            <div>
+              <p class="font-serif text-xl sm:text-2xl font-bold text-noir">Airbrush &amp; HD</p>
+              <p class="text-xs text-espresso/75 mt-0.5 font-medium">Water-Resistant Finish</p>
+            </div>
+            <div>
+              <p class="font-serif text-xl sm:text-2xl font-bold text-noir">Korean Glass</p>
+              <p class="text-xs text-espresso/75 mt-0.5 font-medium">Luminous Bridal Glow</p>
+            </div>
+            <div>
+              <p class="font-serif text-xl sm:text-2xl font-bold text-noir">Full Salon</p>
+              <p class="text-xs text-espresso/75 mt-0.5 font-medium">Pre-Bridal, Hair &amp; Nails</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Framed Showcase -->
+        <div class="lg:col-span-5">
+          <div class="relative mx-auto max-w-md">
+            <div class="relative rounded-[2.25rem] overflow-hidden shadow-2xl border-[5px] border-white bg-velvet aspect-[4/5]">
+              <img src="images/bride1.jpeg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?auto=format&fit=crop&w=900&q=85';" alt="Indian Bridal Couture Makeup by Khushi Patel" class="w-full h-full object-cover object-top animate-kenburns" />
+              <div class="absolute inset-0 bg-gradient-to-t from-noir/85 via-noir/15 to-transparent"></div>
+
+              <!-- Top KM Badge -->
+              <div class="absolute top-4 right-4 w-12 h-12 rounded-full bg-ivory/95 backdrop-blur flex items-center justify-center shadow-lg border border-terracotta/40">
+                <span class="font-serif font-bold text-terracotta text-lg tracking-tighter">KM</span>
+              </div>
+
+              <!-- Bottom Artist Caption -->
+              <div class="absolute bottom-5 left-5 right-5 text-white flex items-end justify-between gap-3">
+                <div>
+                  <p class="font-serif text-2xl font-bold leading-tight">Khushi Patel</p>
+                  <p class="text-[11px] tracking-[0.2em] uppercase text-champagne font-semibold mt-0.5">Lead Bridal Artist &amp; Founder</p>
+                </div>
+                <a href="https://wa.me/919870085600?text=Hello%20Khushi!%20I%20saw%20your%20website%20and%20want%20to%20enquire%20about%20bridal%20dates." target="_blank" rel="noopener" class="bg-terracotta hover:bg-rosegold text-white text-[10px] font-bold tracking-widest uppercase px-3.5 py-2 rounded-full transition shrink-0">
+                  Enquire Now
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT KHUSHI MAKEOVER -->
+    <section id="about" class="py-20 bg-white border-y border-rosegold/25">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl overflow-hidden shadow-xl aspect-[4/4] bg-silk border-2 border-rosegold/30">
+            <img src="images/bride2.jpeg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=800&q=85';" alt="Khushi Makeover Luxury Bridal Studio Ahmedabad" class="w-full h-full object-cover object-top" />
+          </div>
+        </div>
+        <div class="lg:col-span-7 space-y-5">
+          <div class="heading-pill">About The Studio</div>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-noir leading-tight">
+            Bespoke Artistry Crafted Around <span class="italic gold-gradient-text">Your Personality</span>
+          </h2>
+          <p class="text-espresso/85 leading-relaxed text-base">
+            Welcome to <strong class="text-noir font-semibold gold-highlight">Khushi Makeover Bridal Studio &amp; Salon</strong> in South Bopal, Ahmedabad. Led by <strong class="text-noir font-semibold">Khushi Patel</strong>, our studio brings together international luxury cosmetics, modern skin-prep science, and timeless Indian bridal grace.
+          </p>
+          <p class="text-espresso/85 leading-relaxed text-base">
+            Whether you envision a dewy <strong class="text-noir font-semibold">Korean Glass Skin</strong> engagement look, a timeless <strong class="text-noir font-semibold">HD Wedding</strong> transformation, or a flawless <strong class="text-noir font-semibold">Airbrush Reception</strong> finish, every detail—from real floral hairstyling to precision saree draping—is customized exclusively for you.
+          </p>
+          <div class="grid sm:grid-cols-2 gap-4 pt-3">
+            <div class="p-4 rounded-2xl bg-ivory border border-rosegold/30">
+              <p class="font-serif text-xl font-bold text-terracotta">100% Authentic Luxury Brands</p>
+              <p class="text-xs text-espresso/80 mt-1">Skin-safe, long-wear international formulations tailored for Indian celebrations.</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-ivory border border-rosegold/30">
+              <p class="font-serif text-xl font-bold text-terracotta">Complete Head-to-Toe Care</p>
+              <p class="text-xs text-espresso/80 mt-1">Bridal makeup, O3+ &amp; Korean facials, L'Oréal hair spa, and gel/acrylic nail extensions under one roof.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRIDAL, PRE-FUNCTION & SIDER PACKAGES -->
+    <section id="bridal" class="py-20 bg-noir text-ivory">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-3xl mx-auto space-y-4">
+          <div class="heading-pill-dark">Signature Bridal Menu</div>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white">
+            Bridal, Pre-Function &amp; <span class="italic text-champagne underline decoration-rosegold/70 underline-offset-8">Sider Packages</span>
+          </h2>
+          <p class="text-champagne/85 text-sm sm:text-base">
+            Click <strong class="text-white">+ Add</strong> to build your estimate, or tap <strong class="text-emerald-300">WhatsApp Book</strong> to reserve your date directly on <strong class="text-white">+91 98700 85600</strong>.
+          </p>
+        </div>
+
+        <!-- Category Switcher Tabs -->
+        <div class="flex flex-wrap justify-center gap-3 mt-10">
+          <button onclick="filterBridalTab('wedding', this)" class="bridal-tab active-bridal px-6 py-3 rounded-full text-xs font-bold tracking-[0.16em] uppercase bg-terracotta text-white border border-rosegold transition shadow-md">
+            Wedding &amp; Reception
+          </button>
+          <button onclick="filterBridalTab('prefunction', this)" class="bridal-tab px-6 py-3 rounded-full text-xs font-bold tracking-[0.16em] uppercase bg-velvet text-champagne border border-rosegold/35 hover:border-rosegold transition">
+            Pre-Function (Sangeet / Haldi / Engagement)
+          </button>
+          <button onclick="filterBridalTab('sider', this)" class="bridal-tab px-6 py-3 rounded-full text-xs font-bold tracking-[0.16em] uppercase bg-velvet text-champagne border border-rosegold/35 hover:border-rosegold transition">
+            Sider &amp; Party Makeup
+          </button>
+        </div>
+
+        <!-- WEDDING & RECEPTION GRID -->
+        <div id="tab-wedding" class="bridal-panel grid md:grid-cols-3 gap-7 mt-12">
+          <!-- 17,000 -->
+          <div class="rounded-3xl bg-velvet border border-rosegold/30 p-7 flex flex-col justify-between card-hover">
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="text-xs tracking-[0.2em] uppercase text-rosegold font-bold">Classic Bridal</span>
+                <span class="text-xs px-3 py-1 rounded-full bg-white/10 text-champagne font-medium">Wedding / Reception</span>
+              </div>
+              <h3 class="font-serif text-3xl font-bold text-white mt-3">HD Bridal Makeover</h3>
+              <p class="font-serif text-4xl font-bold text-champagne mt-2">₹17,000<span class="text-sm font-sans text-champagne/60 font-normal"> /-</span></p>
+              <ul class="mt-6 space-y-2.5 text-sm text-ivory/85 border-t border-white/10 pt-5">
+                <li>✦ High-Definition (HD) Bridal Makeup</li>
+                <li>✦ Hair Style with Real Flower</li>
+                <li>✦ Premium Eye Lashes &amp; Eye Lenses</li>
+                <li>✦ Traditional Tikko &amp; Nath Setting</li>
+                <li>✦ Professional Saree / Dupatta Draping</li>
+              </ul>
+            </div>
+            <div class="mt-7 flex gap-2.5">
+              <button onclick="addToBag('HD Bridal Makeover (Wedding/Reception)', 17000)" class="flex-1 py-3 rounded-full border border-rosegold text-champagne text-xs font-bold tracking-[0.12em] uppercase hover:bg-rosegold hover:text-noir transition">
+                + Add
+              </button>
+              <a href="https://wa.me/919870085600?text=Hello%20Khushi%20Makeover!%20I%20want%20to%20book%20the%20HD%20Bridal%20Makeover%20Package%20(%E2%82%B917%2C000%2F-)." target="_blank" rel="noopener" class="flex-1 py-3 rounded-full bg-emerald-600 text-white text-xs font-bold tracking-[0.12em] uppercase text-center hover:bg-emerald-500 transition">
+                WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <!-- 22,000 -->
+          <div class="rounded-3xl bg-gradient-to-b from-terracotta/35 to-velvet border-2 border-rosegold p-7 flex flex-col justify-between relative card-hover shadow-2xl">
+            <span class="absolute -top-3.5 right-6 bg-rosegold text-noir text-[10px] font-bold tracking-[0.2em] uppercase px-3.5 py-1 rounded-full shadow">Most Loved</span>
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="text-xs tracking-[0.2em] uppercase text-champagne font-bold">Luminous Bridal</span>
+                <span class="text-xs px-3 py-1 rounded-full bg-white/10 text-champagne font-medium">Wedding / Reception</span>
+              </div>
+              <h3 class="font-serif text-3xl font-bold text-white mt-3">Glass Skin Bridal</h3>
+              <p class="font-serif text-4xl font-bold text-champagne mt-2">₹22,000<span class="text-sm font-sans text-champagne/60 font-normal"> /-</span></p>
+              <ul class="mt-6 space-y-2.5 text-sm text-ivory/90 border-t border-white/15 pt-5">
+                <li>✦ Signature Korean Glass Bridal Makeup</li>
+                <li>✦ Hair Style (Brooch Decoration / Real Flower)</li>
+                <li>✦ Premium Eye Lashes &amp; Eye Lenses</li>
+                <li>✦ Damani, Tikko &amp; Nath Setting</li>
+                <li>✦ Complete Hair Accessories &amp; Saree Draping</li>
+              </ul>
+            </div>
+            <div class="mt-7 flex gap-2.5">
+              <button onclick="addToBag('Glass Skin Bridal Makeover (Wedding/Reception)', 22000)" class="flex-1 py-3 rounded-full border border-champagne text-white text-xs font-bold tracking-[0.12em] uppercase hover:bg-white hover:text-noir transition">
+                + Add
+              </button>
+              <a href="https://wa.me/919870085600?text=Hello%20Khushi%20Makeover!%20I%20want%20to%20book%20the%20Glass%20Skin%20Bridal%20Package%20(%E2%82%B922%2C000%2F-)." target="_blank" rel="noopener" class="flex-1 py-3 rounded-full bg-emerald-600 text-white text-xs font-bold tracking-[0.12em] uppercase text-center hover:bg-emerald-500 transition">
+                WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <!-- 28,000 -->
+          <div class="rounded-3xl bg-velvet border border-rosegold/30 p-7 flex flex-col justify-between card-hover">
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="text-xs tracking-[0.2em] uppercase text-rosegold font-bold">Royal Couture</span>
+                <span class="text-xs px-3 py-1 rounded-full bg-white/10 text-champagne font-medium">All-Inclusive</span>
+              </div>
+              <h3 class="font-serif text-3xl font-bold text-white mt-3">Air Brush Bridal</h3>
+              <p class="font-serif text-4xl font-bold text-champagne mt-2">₹28,000<span class="text-sm font-sans text-champagne/60 font-normal"> /-</span></p>
+              <ul class="mt-6 space-y-2.5 text-sm text-ivory/85 border-t border-white/10 pt-5">
+                <li>✦ Flawless Waterproof Air Brush Makeup</li>
+                <li>✦ Hair Style (Brooch, Real Flower &amp; Hair Extensions)</li>
+                <li>✦ Premium Eye Lashes &amp; Eye Lenses</li>
+                <li>✦ Damani, Tikko, Nath &amp; Hair Accessories</li>
+                <li>✦ Saree Draping + Bridal Nail Extensions Included</li>
+              </ul>
+            </div>
+            <div class="mt-7 flex gap-2.5">
+              <button onclick="addToBag('Air Brush Royal Bridal Package (with Nails)', 28000)" class="flex-1 py-3 rounded-full border border-rosegold text-champagne text-xs font-bold tracking-[0.12em] uppercase hover:bg-rosegold hover:text-noir transition">
+                + Add
+              </button>
+              <a href="https://wa.me/919870085600?text=Hello%20Khushi%20Makeover!%20I%20want%20to%20book%20the%20Air%20Brush%20Bridal%20Package%20(%E2%82%B928%2C000%2F-)." target="_blank" rel="noopener" class="flex-1 py-3 rounded-full bg-emerald-600 text-white text-xs font-bold tracking-[0.12em] uppercase text-center hover:bg-emerald-500 transition">
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRE-FUNCTION GRID -->
+        <div id="tab-prefunction" class="bridal-panel hidden grid md:grid-cols-2 gap-8 max-w-4xl mx-auto mt-12">
+          <!-- 13,000 -->
+          <div class="rounded-3xl bg-velvet border border-rosegold/30 p-8 flex flex-col justify-between card-hover">
+            <div>
+              <span class="text-xs tracking-[0.2em] uppercase text-rosegold font-bold">Sangeet • Haldi • Mehendi • Engagement</span>
+              <h3 class="font-serif text-3xl font-bold text-white mt-2">Pre-Function Glass Look</h3>
+              <p class="font-serif text-4xl font-bold text-champagne mt-2">₹13,000<span class="text-sm font-sans text-champagne/60 font-normal"> /-</span></p>
+              <ul class="mt-6 space-y-2.5 text-sm text-ivory/85 border-t border-white/10 pt-5">
+                <li>✦ Dewy Glass Makeup</li>
+                <li>✦ Hair Style with Real Flower &amp; Decoration</li>
+                <li>✦ Eye Lashes &amp; Eye Lenses</li>
+                <li>✦ Saree / Lehenga Draping</li>
+              </ul>
+            </div>
+            <div class="mt-7 flex gap-2.5">
+              <button onclick="addToBag('Pre-Function Glass Makeup Package', 13000)" class="flex-1 py-3 rounded-full border border-rosegold text-champagne text-xs font-bold tracking-[0.12em] uppercase hover:bg-rosegold hover:text-noir transition">
+                + Add
+              </button>
+              <a href="https://wa.me/919870085600?text=Hello%20Khushi%20Makeover!%20I%20want%20to%20book%20the%20Pre-Function%20Glass%20Look%20(%E2%82%B913%2C000%2F-)." target="_blank" rel="noopener" class="flex-1 py-3 rounded-full bg-emerald-600 text-white text-xs font-bold tracking-[0.12em] uppercase text-center hover:bg-emerald-500 transition">
+                WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <!-- 18,000 -->
+          <div class="rounded-3xl bg-gradient-to-b from-terracotta/35 to-velvet border-2 border-rosegold p-8 flex flex-col justify-between card-hover">
+            <div>
+              <span class="text-xs tracking-[0.2em] uppercase text-champagne font-bold">Sangeet • Haldi • Mehendi • Engagement</span>
+              <h3 class="font-serif text-3xl font-bold text-white mt-2">Pre-Function Water Resistant</h3>
+              <p class="font-serif text-4xl font-bold text-champagne mt-2">₹18,000<span class="text-sm font-sans text-champagne/60 font-normal"> /-</span></p>
+              <ul class="mt-6 space-y-2.5 text-sm text-ivory/90 border-t border-white/15 pt-5">
+                <li>✦ Long-Wear Water Resistant Makeup</li>
+                <li>✦ Custom Hair Style &amp; Hair Decoration</li>
+                <li>✦ Damani, Tikko &amp; Nath Setting</li>
+                <li>✦ Eye Lashes, Eye Lenses &amp; Saree Draping</li>
+              </ul>
+            </div>
+            <div class="mt-7 flex gap-2.5">
+              <button onclick="addToBag('Pre-Function Water Resistant Package', 18000)" class="flex-1 py-3 rounded-full border border-champagne text-white text-xs font-bold tracking-[0.12em] uppercase hover:bg-white hover:text-noir transition">
+                + Add
+              </button>
+              <a href="https://wa.me/919870085600?text=Hello%20Khushi%20Makeover!%20I%20want%20to%20book%20the%20Pre-Function%20Water%20Resistant%20Package%20(%E2%82%B918%2C000%2F-)." target="_blank" rel="noopener" class="flex-1 py-3 rounded-full bg-emerald-600 text-white text-xs font-bold tracking-[0.12em] uppercase text-center hover:bg-emerald-500 transition">
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- SIDER PACKAGES GRID -->
+        <div id="tab-sider" class="bridal-panel hidden grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
+          <!-- 3,500 -->
+          <div class="rounded-3xl bg-velvet border border-rosegold/30 p-6 flex flex-col justify-between card-hover">
+            <div>
+              <span class="text-[11px] tracking-[0.2em] uppercase text-rosegold font-bold">Sider Tier 01</span>
+              <h3 class="font-serif text-2xl font-bold text-white mt-2">Classic Sider</h3>
+              <p class="font-serif text-3xl font-bold text-champagne mt-2">₹3,500<span class="text-xs font-sans text-champagne/60"> /-</span></p>
+              <ul class="mt-5 space-y-2 text-xs text-ivory/85 border-t border-white/10 pt-4">
+                <li>✦ Normal Makeup</li>
+                <li>✦ Hair Styling / Curls</li>
+                <li>✦ Saree Draping</li>
+                <li>✦ Hair Pinup</li>
+              </ul>
+            </div>
+            <div class="mt-6 flex gap-2">
+              <button onclick="addToBag('Sider Classic Makeup', 3500)" class="flex-1 py-2.5 rounded-full border border-rosegold text-champagne text-[11px] font-bold uppercase hover:bg-rosegold hover:text-noir transition">+ Add</button>
+              <a href="https://wa.me/919870085600?text=Hello%20Khushi%20Makeover!%20I%20want%20to%20book%20Classic%20Sider%20Makeup%20(%E2%82%B93%2C500%2F-)." target="_blank" rel="noopener" class="flex-1 py-2.5 rounded-full bg-emerald-600 text-white text-[11px] font-bold uppercase text-center hover:bg-emerald-500 transition">WhatsApp</a>
+            </div>
+          </div>
+
+          <!-- 5,500 -->
+          <div class="rounded-3xl bg-velvet border border-rosegold/30 p-6 flex flex-col justify-between card-hover">
+            <div>
+              <span class="text-[11px] tracking-[0.2em] uppercase text-rosegold font-bold">Sider Tier 02</span>
+              <h3 class="font-serif text-2xl font-bold text-white mt-2">HD Sider</h3>
+              <p class="font-serif text-3xl font-bold text-champagne mt-2">₹5,500<span class="text-xs font-sans text-champagne/60"> /-</span></p>
+              <ul class="mt-5 space-y-2 text-xs text-ivory/85 border-t border-white/10 pt-4">
+                <li>✦ HD Makeup</li>
+                <li>✦ Hair Style &amp; Hair Extension</li>
+                <li>✦ Eye Lashes</li>
+                <li>✦ Saree Draping</li>
+              </ul>
+            </div>
+            <div class="mt-6 flex gap-2">
+              <button onclick="addToBag('Sider HD Makeup', 5500)" class="flex-1 py-2.5 rounded-full border border-rosegold text-champagne text-[11px] font-bold uppercase hover:bg-rosegold hover:text-noir transition">+ Add</button>
+              <a href="https://wa.me/919870085600?text=Hello%20Khushi%20Makeover!%20I%20want%20to%20book%20HD%20Sider%20Makeup%20(%E2%82%B95%2C500%2F-)." target="_blank" rel="noopener" class="flex-1 py-2.5 rounded-full bg-emerald-600 text-white text-[11px] font-bold uppercase text-center hover:bg-emerald-500 transition">WhatsApp</a>
+            </div>
+          </div>
+
+          <!-- 7,500 -->
+          <div class="rounded-3xl bg-velvet border border-rosegold/50 p-6 flex flex-col justify-between card-hover">
+            <div>
+              <span class="text-[11px] tracking-[0.2em] uppercase text-rosegold font-bold">Sider Tier 03</span>
+              <h3 class="font-serif text-2xl font-bold text-white mt-2">Glass Skin Sider</h3>
+              <p class="font-serif text-3xl font-bold text-champagne mt-2">₹7,500<span class="text-xs font-sans text-champagne/60"> /-</span></p>
+              <ul class="mt-5 space-y-2 text-xs text-ivory/85 border-t border-white/10 pt-4">
+                <li>✦ Glass Makeup</li>
+                <li>✦ Hair Style (Real Flower) &amp; Extension</li>
+                <li>✦ Eye Lashes &amp; Eye Lenses</li>
+                <li>✦ Saree Draping</li>
+              </ul>
+            </div>
+            <div class="mt-6 flex gap-2">
+              <button onclick="addToBag('Sider Glass Skin Makeup', 7500)" class="flex-1 py-2.5 rounded-full border border-rosegold text-champagne text-[11px] font-bold uppercase hover:bg-rosegold hover:text-noir transition">+ Add</button>
+              <a href="https://wa.me/919870085600?text=Hello%20Khushi%20Makeover!%20I%20want%20to%20book%20Glass%20Skin%20Sider%20Makeup%20(%E2%82%B97%2C500%2F-)." target="_blank" rel="noopener" class="flex-1 py-2.5 rounded-full bg-emerald-600 text-white text-[11px] font-bold uppercase text-center hover:bg-emerald-500 transition">WhatsApp</a>
+            </div>
+          </div>
+
+          <!-- 10,000 -->
+          <div class="rounded-3xl bg-gradient-to-b from-terracotta/30 to-velvet border-2 border-rosegold p-6 flex flex-col justify-between card-hover">
+            <div>
+              <span class="text-[11px] tracking-[0.2em] uppercase text-champagne font-bold">Sider Luxe 04</span>
+              <h3 class="font-serif text-2xl font-bold text-white mt-2">Water Resistant</h3>
+              <p class="font-serif text-3xl font-bold text-champagne mt-2">₹10,000<span class="text-xs font-sans text-champagne/60"> /-</span></p>
+              <ul class="mt-5 space-y-2 text-xs text-ivory/90 border-t border-white/15 pt-4">
+                <li>✦ Water Resistant Makeup</li>
+                <li>✦ Hair Style (Real Flower) &amp; Decoration</li>
+                <li>✦ Eye Lashes &amp; Eye Lenses</li>
+                <li>✦ Saree Draping, Tikko &amp; Nath</li>
+              </ul>
+            </div>
+            <div class="mt-6 flex gap-2">
+              <button onclick="addToBag('Sider Water Resistant Makeup', 10000)" class="flex-1 py-2.5 rounded-full border border-champagne text-white text-[11px] font-bold uppercase hover:bg-white hover:text-noir transition">+ Add</button>
+              <a href="https://wa.me/919870085600?text=Hello%20Khushi%20Makeover!%20I%20want%20to%20book%20Water%20Resistant%20Sider%20Makeup%20(%E2%82%B910%2C000%2F-)." target="_blank" rel="noopener" class="flex-1 py-2.5 rounded-full bg-emerald-600 text-white text-[11px] font-bold uppercase text-center hover:bg-emerald-500 transition">WhatsApp</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Deposit Note -->
+        <div class="mt-10 text-center">
+          <p class="inline-block text-xs text-champagne/90 bg-white/5 border border-rosegold/35 px-5 py-2.5 rounded-full">
+            <strong>Note:</strong> ₹1,000/- refundable security deposit will be charged for hair extensions and bridal jewellery.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRE-BRIDAL RITUALS -->
+    <section id="pre-bridal" class="py-20 bg-ivory">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto space-y-3">
+          <div class="heading-pill">Pre-Wedding Glow</div>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-noir">
+            Pre-Bridal <span class="italic gold-gradient-text">Care Packages</span>
+          </h2>
+          <p class="text-espresso/80 text-sm sm:text-base">
+            Curated skin, body polishing &amp; Korean hair spa rituals designed for radiant wedding-day skin.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
+          <!-- 6,500 -->
+          <div class="rounded-3xl bg-white border border-rosegold/30 p-6 flex flex-col justify-between card-hover">
+            <div>
+              <span class="text-[11px] tracking-[0.2em] uppercase text-terracotta font-bold">Essential Glow</span>
+              <p class="font-serif text-4xl font-bold text-noir mt-2">₹6,500<span class="text-xs font-sans text-espresso/50"> /-</span></p>
+              <ul class="mt-5 space-y-2 text-xs text-espresso/85 border-t border-rosegold/20 pt-4">
+                <li>• Threading (Eyebrow, Forehead, Upper Lips)</li>
+                <li>• Normal Wax (Full Hands, Legs, Underarms)</li>
+                <li>• Skin Cleanup</li>
+                <li>• O3+ Facial</li>
+                <li>• Regular Manicure &amp; Pedicure</li>
+              </ul>
+            </div>
+            <div class="mt-6 flex gap-2">
+              <button onclick="addToBag('Pre-Bridal Essential Glow Package', 6500)" class="flex-1 py-2.5 rounded-full bg-silk text-noir text-[11px] font-bold uppercase hover:bg-noir hover:text-white transition">+ Add</button>
+              <a href="https://wa.me/919870085600?text=Hello%20Khushi%20Makeover!%20I%20want%20to%20book%20the%20%E2%82%B96%2C500%2F-%20Pre-Bridal%20Package." target="_blank" rel="noopener" class="flex-1 py-2.5 rounded-full bg-terracotta text-white text-[11px] font-bold uppercase text-center hover:bg-noir transition">WhatsApp</a>
+            </div>
+          </div>
+
+          <!-- 10,000 -->
+          <div class="rounded-3xl bg-white border border-rosegold/30 p-6 flex flex-col justify-between card-hover">
+            <div>
+              <span class="text-[11px] tracking-[0.2em] uppercase text-terracotta font-bold">Radiance Ritual</span>
+              <p class="font-serif text-4xl font-bold text-noir mt-2">₹10,000<span class="text-xs font-sans text-espresso/50"> /-</span></p>
+              <ul class="mt-5 space-y-2 text-xs text-espresso/85 border-t border-rosegold/20 pt-4">
+                <li>• Threading (Eyebrow, Forehead, Upper Lips)</li>
+                <li>• Rica Wax (Full Hands, Legs, Underarms) + Bikini Wax</li>
+                <li>• Hydra Facial + Cleanup + Face D-Tan</li>
+                <li>• Regular Manicure &amp; Pedicure</li>
+                <li>• L'Oréal Hair Spa</li>
+              </ul>
+            </div>
+            <div class="mt-6 flex gap-2">
+              <button onclick="addToBag('Pre-Bridal Radiance Ritual', 10000)" class="flex-1 py-2.5 rounded-full bg-silk text-noir text-[11px] font-bold uppercase hover:bg-noir hover:text-white transition">+ Add</button>
+              <a href="https://wa.me/919870085600?text=Hello%20Khushi%20Makeover!%20I%20want%20to%20book%20the%20%E2%82%B910%2C000%2F-%20Pre-Bridal%20Package." target="_blank" rel="noopener" class="flex-1 py-2.5 rounded-full bg-terracotta text-white text-[11px] font-bold uppercase text-center hover:bg-noir transition">WhatsApp</a>
+            </div>
+          </div>
+
+          <!-- 13,000 -->
+          <div class="rounded-3xl bg-white border border-rosegold/40 p-6 flex flex-col justify-between card-hover">
+            <div>
+              <span class="text-[11px] tracking-[0.2em] uppercase text-terracotta font-bold">Bridal Polish</span>
+              <p class="font-serif text-4xl font-bold text-noir mt-2">₹13,000<span class="text-xs font-sans text-espresso/50"> /-</span></p>
+              <ul class="mt-5 space-y-2 text-xs text-espresso/85 border-t border-rosegold/20 pt-4">
+                <li>• Threading + Rica Wax (Hands, Legs, Underarms, Bikini)</li>
+                <li>• Hydra Boost / O3+ Raga Facial + Face Mask</li>
+                <li>• Cleanup + Face &amp; Neck D-Tan</li>
+                <li>• L'Oréal Hair Spa + Manicure &amp; Pedicure</li>
+                <li>• Full Body Polishing (Scrub, Cream Massage &amp; Pack)</li>
+              </ul>
+            </div>
+            <div class="mt-6 flex gap-2">
+              <button onclick="addToBag('Pre-Bridal Polish Package', 13000)" class="flex-1 py-2.5 rounded-full bg-silk text-noir text-[11px] font-bold uppercase hover:bg-noir hover:text-white transition">+ Add</button>
+              <a href="https://wa.me/919870085600?text=Hello%20Khushi%20Makeover!%20I%20want%20to%20book%20the%20%E2%82%B913%2C000%2F-%20Pre-Bridal%20Package." target="_blank" rel="noopener" class="flex-1 py-2.5 rounded-full bg-terracotta text-white text-[11px] font-bold uppercase text-center hover:bg-noir transition">WhatsApp</a>
+            </div>
+          </div>
+
+          <!-- 19,000 -->
+          <div class="rounded-3xl bg-noir text-ivory border-2 border-rosegold p-6 flex flex-col justify-between card-hover shadow-xl">
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="text-[11px] tracking-[0.2em] uppercase text-champagne font-bold">Korean Glass Luxury</span>
+                <span class="text-[10px] bg-terracotta text-white px-2.5 py-0.5 rounded-full uppercase font-bold">VIP</span>
+              </div>
+              <p class="font-serif text-4xl font-bold text-champagne mt-2">₹19,000<span class="text-xs font-sans text-champagne/60"> /-</span></p>
+              <ul class="mt-5 space-y-2 text-xs text-ivory/90 border-t border-white/15 pt-4">
+                <li>✦ Threading + Full Body Rica Wax</li>
+                <li>✦ Korean Glass / Glowing Skin Facial + Korean Mask</li>
+                <li>✦ Cleanup + D-Tan + Manicure &amp; Pedicure</li>
+                <li>✦ Full Body Polishing (Scrub, Massage &amp; Body Pack)</li>
+                <li>✦ Full Body Oil Massage + Korean Hair Spa Therapy</li>
+              </ul>
+            </div>
+            <div class="mt-6 flex gap-2">
+              <button onclick="addToBag('Pre-Bridal Korean Glass VIP Package', 19000)" class="flex-1 py-2.5 rounded-full border border-champagne text-white text-[11px] font-bold uppercase hover:bg-white hover:text-noir transition">+ Add</button>
+              <a href="https://wa.me/919870085600?text=Hello%20Khushi%20Makeover!%20I%20want%20to%20book%20the%20%E2%82%B919%2C000%2F-%20Korean%20Glass%20VIP%20Pre-Bridal%20Package." target="_blank" rel="noopener" class="flex-1 py-2.5 rounded-full bg-emerald-600 text-white text-[11px] font-bold uppercase text-center hover:bg-emerald-500 transition">WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPLETE SALON MENU (SEARCHABLE + DIRECT ADD & WHATSAPP) -->
+    <section id="salon" class="py-20 bg-white border-t border-rosegold/25">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div>
+            <div class="heading-pill">A La Carte Salon</div>
+            <h2 class="font-serif text-3xl sm:text-5xl font-bold text-noir mt-3">
+              Complete Salon <span class="italic gold-gradient-text">Rate Card</span>
+            </h2>
+          </div>
+          <div class="w-full md:w-80">
+            <input type="text" id="salon-search" onkeyup="renderSalonMenu()" placeholder="Search facial, waxing, hair spa, nails..." class="w-full px-5 py-3 rounded-full bg-ivory border-2 border-rosegold/35 text-sm focus:outline-none focus:border-terracotta" />
+          </div>
+        </div>
+
+        <!-- Salon Category Filters -->
+        <div class="flex flex-wrap gap-2.5 mt-8">
+          <button onclick="setSalonCategory('all', this)" class="salon-cat px-5 py-2.5 rounded-full text-xs font-bold tracking-wider uppercase bg-noir text-white">All Services</button>
+          <button onclick="setSalonCategory('skin', this)" class="salon-cat px-5 py-2.5 rounded-full text-xs font-bold tracking-wider uppercase bg-silk text-espresso hover:bg-rosegold/25">Skin &amp; Facials</button>
+          <button onclick="setSalonCategory('waxing', this)" class="salon-cat px-5 py-2.5 rounded-full text-xs font-bold tracking-wider uppercase bg-silk text-espresso hover:bg-rosegold/25">Threading &amp; Waxing</button>
+          <button onclick="setSalonCategory('body', this)" class="salon-cat px-5 py-2.5 rounded-full text-xs font-bold tracking-wider uppercase bg-silk text-espresso hover:bg-rosegold/25">Body Polishing &amp; Spa</button>
+          <button onclick="setSalonCategory('hair', this)" class="salon-cat px-5 py-2.5 rounded-full text-xs font-bold tracking-wider uppercase bg-silk text-espresso hover:bg-rosegold/25">Hair Cut, Spa &amp; Color</button>
+          <button onclick="setSalonCategory('treatments', this)" class="salon-cat px-5 py-2.5 rounded-full text-xs font-bold tracking-wider uppercase bg-silk text-espresso hover:bg-rosegold/25">Keratin, Botox &amp; Nano</button>
+          <button onclick="setSalonCategory('nails', this)" class="salon-cat px-5 py-2.5 rounded-full text-xs font-bold tracking-wider uppercase bg-silk text-espresso hover:bg-rosegold/25">Nails &amp; Mani-Pedi</button>
+        </div>
+
+        <!-- Dynamic Salon Grid -->
+        <div id="salon-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-10"></div>
+      </div>
+    </section>
+
+    <!-- 15-PHOTO EDITORIAL BRIDAL COUTURE MOSAIC COLLAGE -->
+    <section id="lookbook" class="py-20 bg-silk/65 border-t border-rosegold/25">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <div class="heading-pill">15-Look Bridal Couture Collage</div>
+            <h2 class="font-serif text-3xl sm:text-5xl font-bold text-noir mt-3">
+              Signature <span class="italic gold-gradient-text">Bridal Lookbook</span>
+            </h2>
+          </div>
+          <p class="text-xs sm:text-sm text-espresso/80 font-medium">
+            Tap any of the <strong>15 Bridal Couture frames</strong> below to view in full-screen high resolution.
+          </p>
+        </div>
+
+        <!-- Architectural 15-Tile Mosaic Grid -->
+        <div id="mosaic-gallery" class="mosaic-grid"></div>
+      </div>
+    </section>
+
+    <!-- BRIDE TESTIMONIALS & BRIDAL TIPS -->
+    <section id="reviews" class="py-20 bg-white border-t border-rosegold/25">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto space-y-3">
+          <div class="heading-pill">Love Notes</div>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-noir">
+            Words From Our <span class="italic gold-gradient-text">Real Brides</span>
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-7 mt-12">
+          <div class="p-7 rounded-3xl bg-ivory border border-rosegold/30 space-y-4">
+            <div class="text-terracotta text-sm tracking-widest">★★★★★</div>
+            <p class="text-sm text-espresso/85 italic leading-relaxed">
+              "Khushi Patel made my wedding day dream come true! My Korean Glass Skin bridal makeup stayed completely fresh and luminous through all the rituals and emotional moments."
+            </p>
+            <div class="pt-2 border-t border-rosegold/20">
+              <p class="font-serif text-lg font-bold text-noir">Riya Shah</p>
+              <p class="text-[11px] uppercase tracking-wider text-terracotta font-semibold">Wedding Bride • Ahmedabad</p>
+            </div>
+          </div>
+
+          <div class="p-7 rounded-3xl bg-ivory border border-rosegold/30 space-y-4">
+            <div class="text-terracotta text-sm tracking-widest">★★★★★</div>
+            <p class="text-sm text-espresso/85 italic leading-relaxed">
+              "I took the ₹19,000 Korean Glass VIP Pre-Bridal package and Airbrush Wedding look. Everyone kept complimenting my skin glow and real-flower hairstyle!"
+            </p>
+            <div class="pt-2 border-t border-rosegold/20">
+              <p class="font-serif text-lg font-bold text-noir">Nidhi Desai</p>
+              <p class="text-[11px] uppercase tracking-wider text-terracotta font-semibold">Bridal &amp; Pre-Bridal Client</p>
+            </div>
+          </div>
+
+          <div class="p-7 rounded-3xl bg-ivory border border-rosegold/30 space-y-4">
+            <div class="text-terracotta text-sm tracking-widest">★★★★★</div>
+            <p class="text-sm text-espresso/85 italic leading-relaxed">
+              "Best bridal studio in South Bopal! Khushi and her team draped my heavy bridal lehenga effortlessly and customized my eye makeup so naturally."
+            </p>
+            <div class="pt-2 border-t border-rosegold/20">
+              <p class="font-serif text-lg font-bold text-noir">Sneha Patel</p>
+              <p class="text-[11px] uppercase tracking-wider text-terracotta font-semibold">Reception &amp; Sangeet Bride</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & DIRECT WHATSAPP CONSULTATION -->
+    <section id="contact" class="py-20 bg-noir text-ivory">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12">
+        <div class="lg:col-span-5 space-y-6">
+          <div class="heading-pill-dark">Visit The Studio</div>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white leading-tight">
+            Reserve Your <span class="italic text-champagne underline decoration-rosegold underline-offset-8">Bridal Date</span>
+          </h2>
+          <p class="text-champagne/85 text-sm leading-relaxed">
+            Book a private bridal consultation or salon appointment with <strong class="text-white">Khushi Patel</strong> in South Bopal, Ahmedabad.
+          </p>
+
+          <div class="space-y-4 pt-2 text-sm">
+            <div class="p-4 rounded-2xl bg-velvet border border-rosegold/30">
+              <p class="text-xs uppercase tracking-widest text-rosegold font-bold">Studio Address</p>
+              <p class="text-white mt-1 font-medium">Shop No. 3, Rhythm Aura, Aarohi Club Rd, South Bopal, Ahmedabad, Gujarat</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-velvet border border-rosegold/30">
+              <p class="text-xs uppercase tracking-widest text-rosegold font-bold">Direct WhatsApp &amp; Call</p>
+              <a href="https://wa.me/919870085600" target="_blank" rel="noopener" class="text-white text-lg font-serif font-bold hover:text-champagne mt-1 block">+91 98700 85600</a>
+              <p class="text-xs text-champagne/75 mt-0.5">Studio Desk: +91 81281 54675</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-velvet border border-rosegold/30">
+              <p class="text-xs uppercase tracking-widest text-rosegold font-bold">Follow Our Work</p>
+              <p class="text-white mt-1 font-medium">Instagram &amp; Facebook: <span class="text-champagne">@khushimakeover_official</span></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <form onsubmit="submitWhatsAppBooking(event)" class="rounded-3xl bg-velvet border border-rosegold/35 p-7 sm:p-10 space-y-5 shadow-2xl">
+            <h3 class="font-serif text-3xl font-bold text-white">Send Instant WhatsApp Inquiry</h3>
+            <p class="text-xs text-champagne/80">Fill in your details below to send your booking inquiry straight to <strong class="text-white">+91 98700 85600</strong>.</p>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs uppercase tracking-wider text-champagne mb-1.5 font-semibold">Your Name *</label>
+                <input type="text" id="cust-name" required placeholder="e.g. Ananya Patel" class="w-full px-4 py-3 rounded-xl bg-noir/80 border border-rosegold/35 text-white text-sm focus:outline-none focus:border-rosegold" />
+              </div>
+              <div>
+                <label class="block text-xs uppercase tracking-wider text-champagne mb-1.5 font-semibold">Phone / WhatsApp *</label>
+                <input type="tel" id="cust-phone" required placeholder="+91 98765 43210" class="w-full px-4 py-3 rounded-xl bg-noir/80 border border-rosegold/35 text-white text-sm focus:outline-none focus:border-rosegold" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs uppercase tracking-wider text-champagne mb-1.5 font-semibold">Event / Appointment Date *</label>
+                <input type="date" id="cust-date" required class="w-full px-4 py-3 rounded-xl bg-noir/80 border border-rosegold/35 text-white text-sm focus:outline-none focus:border-rosegold" />
+              </div>
+              <div>
+                <label class="block text-xs uppercase tracking-wider text-champagne mb-1.5 font-semibold">Service Interest</label>
+                <select id="cust-service" class="w-full px-4 py-3 rounded-xl bg-noir/80 border border-rosegold/35 text-white text-sm focus:outline-none focus:border-rosegold">
+                  <option value="Bridal Wedding / Reception Makeover">Bridal Wedding / Reception Makeover</option>
+                  <option value="Pre-Function (Sangeet / Haldi / Engagement)">Pre-Function (Sangeet / Haldi / Engagement)</option>
+                  <option value="Pre-Bridal Care Package">Pre-Bridal Care Package</option>
+                  <option value="Sider / Party Makeup">Sider / Party Makeup</option>
+                  <option value="Salon Services (Skin / Hair / Nails)">Salon Services (Skin / Hair / Nails)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs uppercase tracking-wider text-champagne mb-1.5 font-semibold">Notes / Venue Details</label>
+              <textarea id="cust-notes" rows="3" placeholder="Tell us about your event timing, number of siders, or preferred makeup look..." class="w-full px-4 py-3 rounded-xl bg-noir/80 border border-rosegold/35 text-white text-sm focus:outline-none focus:border-rosegold"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-4 rounded-full bg-emerald-600 text-white font-bold text-xs tracking-[0.18em] uppercase hover:bg-emerald-500 transition shadow-lg">
+              Send Inquiry on WhatsApp (+91 98700 85600)
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER WITH DEVELOPER CREDIT -->
+  <footer class="bg-velvet text-champagne/80 border-t border-rosegold/25 py-10 px-4">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+      <div>
+        <p class="font-serif text-xl font-bold text-white tracking-wider">KHUSHI MAKEOVER</p>
+        <p class="text-xs text-champagne/70 mt-0.5">Bridal Studio &amp; Salon • Shop No. 3, Rhythm Aura, South Bopal, Ahmedabad</p>
+      </div>
+      <div class="text-xs space-y-1 md:text-right">
+        <p>© 2026 Khushi Makeover. All Rights Reserved.</p>
+        <p class="text-champagne">Designed &amp; Developed with ❤️ by <span class="text-white font-semibold underline decoration-rosegold">Devangi Panchal</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON (+91 98700 85600) -->
+  <a href="https://wa.me/919870085600?text=Hello%20Khushi%20Makeover!%20I%20would%20like%20to%20enquire%20about%20your%20Bridal%20%26%20Salon%20packages." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-40 flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white px-4 py-3 rounded-full shadow-2xl transition transform hover:scale-105">
+    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+    <span class="text-xs font-bold tracking-wider uppercase hidden sm:inline">WhatsApp Us</span>
+  </a>
+
+  <!-- MY BRIDAL BAG DRAWER -->
+  <div id="bag-drawer" class="fixed inset-0 z-50 hidden">
+    <div onclick="toggleBag()" class="absolute inset-0 bg-noir/65 backdrop-blur-sm"></div>
+    <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-ivory shadow-2xl flex flex-col justify-between p-6">
+      <div>
+        <div class="flex items-center justify-between pb-4 border-b border-rosegold/30">
+          <div>
+            <h3 class="font-serif text-2xl font-bold text-noir">My Bridal &amp; Salon Bag</h3>
+            <p class="text-xs text-espresso/70">Select services to send estimate on WhatsApp</p>
+          </div>
+          <button onclick="toggleBag()" class="w-9 h-9 rounded-full bg-silk flex items-center justify-center text-noir hover:bg-terracotta hover:text-white transition">✕</button>
+        </div>
+        <div id="bag-items" class="mt-5 space-y-3 max-h-[55vh] overflow-y-auto pr-1"></div>
+      </div>
+
+      <div class="pt-4 border-t border-rosegold/30 space-y-4">
+        <div class="flex items-center justify-between text-base font-bold text-noir">
+          <span>Estimated Total</span>
+          <span id="bag-total" class="font-serif text-2xl text-terracotta">₹0 /-</span>
+        </div>
+        <button onclick="checkoutBagWhatsApp()" class="w-full py-3.5 rounded-full bg-emerald-600 text-white text-xs font-bold tracking-[0.16em] uppercase hover:bg-emerald-500 transition shadow-lg">
+          Send Estimate on WhatsApp (+91 98700 85600)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FULL-SCREEN ZOOM LIGHTBOX MODAL FOR 15 PHOTOS -->
+  <div id="lightbox" class="fixed inset-0 z-50 hidden bg-noir/95 backdrop-blur-md flex flex-col items-center justify-center p-4">
+    <!-- Top Controls -->
+    <div class="w-full max-w-5xl flex items-center justify-between text-white pb-3">
+      <div class="flex items-center gap-3">
+        <span id="lightbox-counter" class="text-xs font-bold tracking-[0.2em] uppercase bg-terracotta px-3 py-1 rounded-full">01 / 15</span>
+        <span id="lightbox-caption" class="font-serif text-lg sm:text-xl text-champagne">Bridal Couture Look</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <button onclick="toggleZoom()" id="zoom-btn" class="px-3.5 py-1.5 rounded-full bg-white/15 hover:bg-white/25 text-xs font-semibold tracking-wider uppercase transition">
+          🔍 Zoom In
+        </button>
+        <button onclick="closeLightbox()" class="w-9 h-9 rounded-full bg-white/15 hover:bg-terracotta text-white flex items-center justify-center transition" aria-label="Close Lightbox">✕</button>
+      </div>
+    </div>
+
+    <!-- Image Stage -->
+    <div class="relative w-full max-w-5xl flex-1 flex items-center justify-center overflow-hidden">
+      <button onclick="navigateLightbox(-1)" class="absolute left-2 sm:left-4 z-10 w-11 h-11 rounded-full bg-white/15 hover:bg-terracotta text-white text-2xl flex items-center justify-center transition" aria-label="Previous Look">‹</button>
+
+      <div class="max-h-[76vh] max-w-[85vw] overflow-auto flex items-center justify-center rounded-2xl">
+        <img id="lightbox-img" src="" alt="Bridal Couture Look" onclick="toggleZoom()" class="max-h-[75vh] w-auto object-contain rounded-xl transition-transform duration-300 cursor-zoom-in" />
+      </div>
+
+      <button onclick="navigateLightbox(1)" class="absolute right-2 sm:right-4 z-10 w-11 h-11 rounded-full bg-white/15 hover:bg-terracotta text-white text-2xl flex items-center justify-center transition" aria-label="Next Look">›</button>
+    </div>
+
+    <!-- Bottom WhatsApp CTA inside Lightbox -->
+    <div class="pt-3 text-center">
+      <a id="lightbox-wa-btn" href="https://wa.me/919870085600" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold tracking-[0.15em] uppercase px-6 py-2.5 rounded-full transition">
+        <span>Book This Bridal Look on WhatsApp</span>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    const WHATSAPP_NUMBER = '919870085600';
+
+    /* =========================================================
+       15-PHOTO BRIDAL COUTURE LOOKBOOK DATA
+    ========================================================= */
+    const bridalLooks = [
+      { src: 'images/bride1.jpeg',  fallback: 'https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?auto=format&fit=crop&w=900&q=85',  title: 'Royal Crimson Bridal Couture', tag: 'Signature Bride 01' },
+      { src: 'images/bride2.jpeg',  fallback: 'https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=900&q=85',  title: 'Luminous Korean Glass Bride',  tag: 'Signature Bride 02' },
+      { src: 'images/bride3.jpeg',  fallback: 'https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=900&q=85',  title: 'Gold & Maroon Heritage Look',  tag: 'Signature Bride 03' },
+      { src: 'images/bride4.jpeg',  fallback: 'https://images.unsplash.com/photo-1621621667797-e06afc217fb0?auto=format&fit=crop&w=900&q=85',  title: 'Velvet Reception Airbrush',    tag: 'Signature Bride 04' },
+      { src: 'images/bride5.jpeg',  fallback: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=85',  title: 'Pastel Engagement Elegance',   tag: 'Signature Bride 05' },
+      { src: 'images/bride6.jpeg',  fallback: 'https://images.unsplash.com/photo-1594465919760-441fe5908ab0?auto=format&fit=crop&w=900&q=85',  title: 'Real Floral Bun & Draping',    tag: 'Signature Bride 06' },
+      { src: 'images/bride7.jpeg',  fallback: 'https://images.unsplash.com/photo-1544078751-58fee2d8a03b?auto=format&fit=crop&w=900&q=85',  title: 'Sangeet Glam Smokey Eyes',     tag: 'Signature Bride 07' },
+      { src: 'images/bride8.jpeg',  fallback: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=85',  title: 'Traditional Gujarati Panetar', tag: 'Signature Bride 08' },
+      { src: 'images/bride9.jpeg',  fallback: 'https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=900&q=85',  title: 'Dewy Rose Gold Reception',     tag: 'Signature Bride 09' },
+      { src: 'images/bride10.jpeg', fallback: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=85',  title: 'Intricate Nath & Damani Art',  tag: 'Signature Bride 10' },
+      { src: 'images/bride11.jpeg', fallback: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=85',  title: 'Haldi Sun-Kissed Glow',        tag: 'Signature Bride 11' },
+      { src: 'images/bride12.jpeg', fallback: 'https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=85',  title: 'Bridal Nail Art & Extensions', tag: 'Signature Bride 12' },
+      { src: 'images/bride13.jpeg', fallback: 'https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=900&q=85',  title: 'Soft Matte HD Portrait',       tag: 'Signature Bride 13' },
+      { src: 'images/bride14.jpeg', fallback: 'https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=900&q=85',  title: 'Cocktail Evening Shimmer',     tag: 'Signature Bride 14' },
+      { src: 'images/bride15.jpeg', fallback: 'https://images.unsplash.com/photo-1526045478516-99145907023c?auto=format&fit=crop&w=900&q=85',  title: 'Timeless Maharani Finale',     tag: 'Signature Bride 15' }
+    ];
+
+    function renderMosaicGallery() {
+      const container = document.getElementById('mosaic-gallery');
+      container.innerHTML = bridalLooks.map((look, idx) => `
+        <button type="button" onclick="openLightbox(${idx})" class="tile-${idx + 1} group relative rounded-2xl overflow-hidden bg-velvet shadow-md border border-rosegold/25 focus:outline-none focus:ring-2 focus:ring-terracotta text-left">
+          <img src="${look.src}" onerror="this.onerror=null;this.src='${look.fallback}';" alt="${look.title}" loading="lazy" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-noir/80 via-noir/10 to-transparent opacity-80 group-hover:opacity-95 transition"></div>
+          <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-noir/70 backdrop-blur text-[10px] font-bold tracking-widest uppercase text-champagne border border-rosegold/40">
+            #${String(idx + 1).padStart(2, '0')}
+          </span>
+          <div class="absolute bottom-3 left-3 right-3 flex items-end justify-between gap-2">
+            <div>
+              <p class="font-serif text-sm sm:text-base font-bold text-white leading-snug">${look.title}</p>
+            </div>
+            <span class="w-7 h-7 rounded-full bg-white/20 backdrop-blur text-white text-xs flex items-center justify-center shrink-0 group-hover:bg-terracotta transition">⤢</span>
+          </div>
+        </button>
+      `).join('');
+    }
+
+    let currentLightboxIdx = 0;
+    let isZoomed = false;
+
+    function openLightbox(idx) {
+      currentLightboxIdx = idx;
+      isZoomed = false;
+      updateLightboxUI();
+      document.getElementById('lightbox').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    function navigateLightbox(step) {
+      currentLightboxIdx = (currentLightboxIdx + step + bridalLooks.length) % bridalLooks.length;
+      isZoomed = false;
+      updateLightboxUI();
+    }
+
+    function toggleZoom() {
+      isZoomed = !isZoomed;
+      const img = document.getElementById('lightbox-img');
+      const btn = document.getElementById('zoom-btn');
+      if (isZoomed) {
+        img.style.transform = 'scale(1.65)';
+        img.classList.remove('cursor-zoom-in');
+        img.classList.add('cursor-zoom-out');
+        btn.textContent = '🔍 Zoom Out';
+      } else {
+        img.style.transform = 'scale(1)';
+        img.classList.remove('cursor-zoom-out');
+        img.classList.add('cursor-zoom-in');
+        btn.textContent = '🔍 Zoom In';
+      }
+    }
+
+    function updateLightboxUI() {
+      const look = bridalLooks[currentLightboxIdx];
+      const img = document.getElementById('lightbox-img');
+      img.style.transform = 'scale(1)';
+      img.onerror = function() { this.onerror = null; this.src = look.fallback; };
+      img.src = look.src;
+      document.getElementById('lightbox-counter').textContent = `${String(currentLightboxIdx + 1).padStart(2, '0')} / ${bridalLooks.length}`;
+      document.getElementById('lightbox-caption').textContent = look.title;
+      document.getElementById('zoom-btn').textContent = '🔍 Zoom In';
+      const msg = encodeURIComponent(`Hello Khushi Makeover! I loved "${look.title}" (Look #${currentLightboxIdx + 1}) from your website and would like to book a consultation.`);
+      document.getElementById('lightbox-wa-btn').href = `https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`;
+    }
+
+    document.addEventListener('keydown', (e) => {
+      const lb = document.getElementById('lightbox');
+      if (lb.classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowRight') navigateLightbox(1);
+      if (e.key === 'ArrowLeft') navigateLightbox(-1);
+    });
+
+    /* =========================================================
+       COMPLETE SALON RATE CARD DATA
+    ========================================================= */
+    const salonCatalog = [
+      {
+        category: 'skin',
+        title: 'Cleanup & Basic Facials',
+        items: [
+          { name: 'Cleanup (Acne / Dry / Oily Skin)', price: 500 },
+          { name: 'Tan Clear Facial (Tanned Skin)', price: 800 },
+          { name: 'Glovite Facial (Dry Skin)', price: 1200 },
+          { name: 'Sensi Glow Facial (Sensitive Skin)', price: 1800 }
+        ]
+      },
+      {
+        category: 'skin',
+        title: 'Advance & Luxurious Facials',
+        items: [
+          { name: 'Light & Bright Advance Facial', price: 2100 },
+          { name: 'O3+ Glowing Skin Facial', price: 2500 },
+          { name: 'Hydra Boost Skin Facial', price: 5000 },
+          { name: 'Korean Glass Skin Facial', price: 5600 },
+          { name: 'Korean Glass Face Mask', price: 350 }
+        ]
+      },
+      {
+        category: 'skin',
+        title: 'D-Tan & Face Pack',
+        items: [
+          { name: 'D-Tan Face & Neck', price: 500 },
+          { name: 'D-Tan Under Arms', price: 300 },
+          { name: 'D-Tan Back of Arms', price: 350 },
+          { name: 'D-Tan Full Arms', price: 400 },
+          { name: 'D-Tan Full Legs', price: 600 },
+          { name: 'D-Tan Full Front / Full Back', price: 800 },
+          { name: 'D-Tan Full Body', price: 3200 }
+        ]
+      },
+      {
+        category: 'waxing',
+        title: 'Threading & Chocolate Wax',
+        items: [
+          { name: 'Threading: Eyebrow & Forehead', price: 70 },
+          { name: 'Threading: Upper Lips', price: 30 },
+          { name: 'Threading: Full Face', price: 250 },
+          { name: 'Chocolate Wax: Under Arms', price: 100 },
+          { name: 'Chocolate Wax: Full Arms', price: 300 },
+          { name: 'Chocolate Wax: Full Legs', price: 400 },
+          { name: 'Chocolate Wax: Full Body', price: 2900 }
+        ]
+      },
+      {
+        category: 'waxing',
+        title: 'Liposoluble Rica Waxing',
+        items: [
+          { name: 'Rica Wax: Eyebrow / Full Face', price: 280 },
+          { name: 'Rica Wax: Under Arms', price: 180 },
+          { name: 'Rica Wax: Half Arms / Half Legs', price: 450 },
+          { name: 'Rica Wax: Full Arms', price: 400 },
+          { name: 'Rica Wax: Full Legs', price: 650 },
+          { name: 'Rica Wax: Bikini', price: 550 },
+          { name: 'Rica Wax: Full Body', price: 3500 }
+        ]
+      },
+      {
+        category: 'body',
+        title: 'Body Polishing & Oil Massage',
+        items: [
+          { name: 'Body Polishing: Full Front & Back', price: 1800 },
+          { name: 'Body Polishing: Full Arms & Legs', price: 2100 },
+          { name: 'Glowing Skin Full Body Polishing', price: 6500 },
+          { name: 'Head & Neck Oil Massage', price: 400 },
+          { name: 'Full Back Oil Massage', price: 600 },
+          { name: 'Full Arms & Legs Oil Massage', price: 1100 },
+          { name: 'Full Body Oil Massage', price: 2800 }
+        ]
+      },
+      {
+        category: 'hair',
+        title: 'Hair Cut & Styling',
+        items: [
+          { name: 'Kids Hair Cut (Under 5 Years)', price: 400 },
+          { name: 'Master Stylist Hair Cut', price: 700 },
+          { name: 'Advance Stylist Hair Cut', price: 1000 },
+          { name: 'Hair Wash with Blow Dry', price: 500 },
+          { name: 'Only Blow Dry', price: 400 },
+          { name: 'Iron Tongs / Ironing Straightening', price: 800 }
+        ]
+      },
+      {
+        category: 'hair',
+        title: "L'Oréal & Korean Hair Spa",
+        items: [
+          { name: "L'Oréal Spa (Neck / Shoulder)", price: 900 },
+          { name: "L'Oréal Spa (Below Shoulder / Waist)", price: 1700 },
+          { name: "L'Oréal Spa (Below Waist)", price: 2100 },
+          { name: 'Korean Hair Spa (Neck / Shoulder)', price: 2600 },
+          { name: 'Korean Hair Spa (Below Shoulder / Waist)', price: 4600 },
+          { name: 'Korean Hair Spa + Face Mask Therapy', price: 8900 }
+        ]
+      },
+      {
+        category: 'hair',
+        title: "L'Oréal Hair Color & Highlights",
+        items: [
+          { name: 'Roots Touch Up (Majirel / Inoa)', price: 650 },
+          { name: 'Global Color Touch Up', price: 1700 },
+          { name: 'Per Streak Highlight (Majirel / Inoa)', price: 350 },
+          { name: 'Global Color Inoa (Shoulder)', price: 4500 },
+          { name: 'Global Color Inoa (Below Waist)', price: 7000 },
+          { name: 'Global Highlights (Shoulder to Waist)', price: 5800 }
+        ]
+      },
+      {
+        category: 'treatments',
+        title: 'Hair Shine Straightening & Botox',
+        items: [
+          { name: 'Shine Straightening (Up to Shoulder)', price: 2500 },
+          { name: 'Shine Straightening (Below Shoulder)', price: 4900 },
+          { name: 'Shine Straightening (Below Waist)', price: 8900 },
+          { name: 'Botox Treatment (Up to Shoulder)', price: 2500 },
+          { name: 'Botox Treatment (Below Shoulder)', price: 3500 },
+          { name: 'Botox Treatment (Below Waist)', price: 7500 }
+        ]
+      },
+      {
+        category: 'treatments',
+        title: 'Pro Keratin & Nano Plastia',
+        items: [
+          { name: 'Pro Keratin (Up to Shoulder)', price: 2900 },
+          { name: 'Pro Keratin (Below Shoulder)', price: 4900 },
+          { name: 'Pro Keratin (Below Waist)', price: 8900 },
+          { name: 'Nano Plastia (Up to Shoulder)', price: 3900 },
+          { name: 'Nano Plastia (Below Shoulder)', price: 5900 },
+          { name: 'Nano Plastia (Below Waist)', price: 9900 },
+          { name: 'Hair Protein Treatment', price: 5000 }
+        ]
+      },
+      {
+        category: 'nails',
+        title: 'Nails, Extensions & Mani-Pedi',
+        items: [
+          { name: 'Relaxing Hand Manicure & Leg Pedicure', price: 2000 },
+          { name: 'Premium Hand Manicure & Leg Pedicure', price: 3200 },
+          { name: 'Real Nail Gel Polish / Gel Art', price: 399 },
+          { name: 'Temporary Extensions & Gel Polish', price: 699 },
+          { name: 'Temporary Extensions & Gel Art', price: 1299 },
+          { name: 'Gel Extensions & Gel Polish / Art', price: 1899 },
+          { name: 'Acrylic Extensions & Gel Polish / Art', price: 1999 },
+          { name: 'Acrylic Extensions & Acrylic Art', price: 2399 }
+        ]
+      }
+    ];
+
+    let activeSalonCat = 'all';
+
+    function setSalonCategory(cat, btn) {
+      activeSalonCat = cat;
+      document.querySelectorAll('.salon-cat').forEach(b => {
+        b.classList.remove('bg-noir', 'text-white');
+        b.classList.add('bg-silk', 'text-espresso');
+      });
+      btn.classList.remove('bg-silk', 'text-espresso');
+      btn.classList.add('bg-noir', 'text-white');
+      renderSalonMenu();
+    }
+
+    function renderSalonMenu() {
+      const q = (document.getElementById('salon-search').value || '').toLowerCase().trim();
+      const grid = document.getElementById('salon-grid');
+      const filtered = salonCatalog.filter(group => {
+        if (activeSalonCat !== 'all' && group.category !== activeSalonCat) return false;
+        if (!q) return true;
+        return group.title.toLowerCase().includes(q) || group.items.some(i => i.name.toLowerCase().includes(q));
+      });
+
+      grid.innerHTML = filtered.map(group => {
+        const itemsHtml = group.items
+          .filter(i => !q || i.name.toLowerCase().includes(q) || group.title.toLowerCase().includes(q))
+          .map(item => {
+            const waText = encodeURIComponent(`Hello Khushi Makeover! I would like to book "${item.name}" (₹${item.price.toLocaleString('en-IN')}/-).`);
+            return `
+              <div class="flex items-center justify-between gap-2 py-2.5 border-b border-rosegold/15 last:border-none">
+                <span class="text-xs sm:text-sm text-espresso font-medium">${item.name}</span>
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <span class="font-serif font-bold text-base text-noir mr-1">₹${item.price.toLocaleString('en-IN')}/-</span>
+                  <button onclick="addToBag('${item.name.replace(/'/g, "\\'")}', ${item.price})" title="Add to Estimate Bag" class="w-7 h-7 rounded-full bg-silk text-noir text-xs font-bold hover:bg-noir hover:text-white transition">+</button>
+                  <a href="https://wa.me/${WHATSAPP_NUMBER}?text=${waText}" target="_blank" rel="noopener" title="Book on WhatsApp" class="px-2.5 py-1 rounded-full bg-emerald-600 text-white text-[10px] font-bold uppercase hover:bg-emerald-500 transition">WA</a>
+                </div>
+              </div>
+            `;
+          }).join('');
+
+        return `
+          <div class="rounded-3xl bg-ivory border border-rosegold/30 p-6 card-hover">
+            <h3 class="font-serif text-2xl font-bold text-noir pb-3 border-b border-rosegold/30">${group.title}</h3>
+            <div class="mt-2">${itemsHtml}</div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    /* =========================================================
+       BRIDAL TABS & INTERACTIVE BAG + WHATSAPP CHECKOUT
+    ========================================================= */
+    function filterBridalTab(tab, btn) {
+      document.querySelectorAll('.bridal-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById('tab-' + tab).classList.remove('hidden');
+      document.querySelectorAll('.bridal-tab').forEach(b => {
+        b.classList.remove('bg-terracotta', 'text-white', 'border-rosegold');
+        b.classList.add('bg-velvet', 'text-champagne', 'border-rosegold/35');
+      });
+      btn.classList.remove('bg-velvet', 'text-champagne', 'border-rosegold/35');
+      btn.classList.add('bg-terracotta', 'text-white', 'border-rosegold');
+    }
+
+    let bag = [];
+
+    function addToBag(name, price) {
+      bag.push({ name, price });
+      updateBagUI();
+      const drawer = document.getElementById('bag-drawer');
+      if (drawer.classList.contains('hidden')) toggleBag();
+    }
+
+    function removeFromBag(index) {
+      bag.splice(index, 1);
+      updateBagUI();
+    }
+
+    function toggleBag() {
+      document.getElementById('bag-drawer').classList.toggle('hidden');
+    }
+
+    function updateBagUI() {
+      document.getElementById('bag-count').textContent = bag.length;
+      const container = document.getElementById('bag-items');
+      const totalEl = document.getElementById('bag-total');
+      if (bag.length === 0) {
+        container.innerHTML = `<p class="text-sm text-espresso/65 text-center py-10">Your bag is empty. Add any Bridal, Pre-Bridal, or Salon service to calculate an instant estimate.</p>`;
+        totalEl.textContent = '₹0 /-';
+        return;
+      }
+      let total = 0;
+      container.innerHTML = bag.map((item, i) => {
+        total += item.price;
+        return `
+          <div class="flex items-center justify-between gap-3 p-3.5 rounded-2xl bg-white border border-rosegold/25">
+            <div>
+              <p class="text-xs font-bold text-noir">${item.name}</p>
+              <p class="text-xs text-terracotta font-semibold mt-0.5">₹${item.price.toLocaleString('en-IN')}/-</p>
+            </div>
+            <button onclick="removeFromBag(${i})" class="text-xs text-espresso/50 hover:text-terracotta px-2 py-1">✕</button>
+          </div>
+        `;
+      }).join('');
+      totalEl.textContent = `₹${total.toLocaleString('en-IN')} /-`;
+    }
+
+    function checkoutBagWhatsApp() {
+      if (bag.length === 0) {
+        window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Hello Khushi Makeover! I would like to book an appointment.')}`, '_blank');
+        return;
+      }
+      let total = 0;
+      const lines = bag.map((item, idx) => {
+        total += item.price;
+        return `${idx + 1}. ${item.name} — ₹${item.price.toLocaleString('en-IN')}/-`;
+      }).join('\n');
+      const message = `Hello Khushi Makeover! ✨\nI selected these services on your website:\n\n${lines}\n\n*Estimated Total: ₹${total.toLocaleString('en-IN')}/-*\nPlease share available appointment slots.`;
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`, '_blank');
+    }
+
+    function submitWhatsAppBooking(e) {
+      e.preventDefault();
+      const name = document.getElementById('cust-name').value.trim();
+      const phone = document.getElementById('cust-phone').value.trim();
+      const date = document.getElementById('cust-date').value;
+      const service = document.getElementById('cust-service').value;
+      const notes = document.getElementById('cust-notes').value.trim();
+
+      const msg = `Hello Khushi Makeover! 💄✨\nNew Website Booking Inquiry:\n\n• *Name:* ${name}\n• *Phone:* ${phone}\n• *Event Date:* ${date}\n• *Service:* ${service}${notes ? `\n• *Notes:* ${notes}` : ''}`;
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank');
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+
+    // Initialize Page
+    renderMosaicGallery();
+    renderSalonMenu();
+    updateBagUI();
+  </script>
+</body>
 </html>
