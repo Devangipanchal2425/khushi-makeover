@@ -323,39 +323,82 @@
       </div>
     </section>
 
-    <!-- ABOUT KHUSHI MAKEOVER -->
+<!-- ABOUT KHUSHI MAKEOVER (EDITORIAL ARTIST PROFILE) -->
     <section id="about" class="py-20 bg-white border-y border-rosegold/25">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 items-center">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        <!-- Left Portrait with Circular Studio Stamp -->
         <div class="lg:col-span-5">
-          <div class="relative rounded-3xl overflow-hidden shadow-xl aspect-[4/4] bg-silk border-2 border-rosegold/30">
-            <img src="images/bride2.jpeg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=800&q=85';" alt="Khushi Makeover Luxury Bridal Studio Ahmedabad" class="w-full h-full object-cover object-[center_20%]" />
+          <div class="relative mx-auto max-w-md pb-6 pl-4">
+            <div class="relative rounded-2xl overflow-hidden shadow-2xl aspect-[4/5] bg-silk border-2 border-rosegold/30">
+              <img src="images/khushu.jpeg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=800&q=85';" alt="Khushi Patel — Makeup Artist & Founder" class="w-full h-full object-cover object-[center_15%]" />
+            </div>
+
+            <!-- Rotating Circular Artist Seal Stamp -->
+            <div class="absolute bottom-0 left-0 w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-ivory/95 backdrop-blur-md shadow-xl border border-terracotta/30 flex items-center justify-center">
+              <svg viewBox="0 0 120 120" class="w-full h-full animate-[spin_18s_linear_infinite]">
+                <defs>
+                  <path id="artistSealPath" d="M 60, 60 m -42, 0 a 42,42 0 1,1 84,0 a 42,42 0 1,1 -84,0" />
+                </defs>
+                <text fill="#9E4B3B" font-size="9.5" font-weight="700" letter-spacing="2.4">
+                  <textPath href="#artistSealPath" startOffset="0%">
+                    KHUSHI MAKEOVER • MAKEUP ARTIST •
+                  </textPath>
+                </text>
+              </svg>
+              <span class="absolute font-serif text-xl sm:text-2xl font-bold text-terracotta tracking-tighter">KM</span>
+            </div>
           </div>
         </div>
+
+        <!-- Right Editorial Artist Bio -->
         <div class="lg:col-span-7 space-y-5">
-          <div class="heading-pill">About The Studio</div>
-          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-noir leading-tight">
-            Bespoke Artistry Crafted Around <span class="italic gold-gradient-text">Your Personality</span>
+          <p class="text-xs sm:text-sm tracking-[0.28em] uppercase text-terracotta font-bold">
+            Khushi Patel
+          </p>
+          <h2 class="font-serif text-4xl sm:text-5xl lg:text-[54px] font-bold text-noir tracking-tight uppercase leading-[1.05]">
+            Makeup Artist <span class="italic font-semibold gold-gradient-text normal-case">&amp; Founder</span>
           </h2>
-          <p class="text-espresso/85 leading-relaxed text-base">
-            Welcome to <strong class="text-noir font-semibold gold-highlight">Khushi Makeover Bridal Studio &amp; Salon</strong> in South Bopal, Ahmedabad. Led by <strong class="text-noir font-semibold">Khushi Patel</strong>, our studio brings together international luxury cosmetics, modern skin-prep science, and timeless Indian bridal grace.
+
+          <p class="text-noir font-semibold text-base sm:text-lg leading-relaxed pt-1">
+            I am a passionate bridal makeup artist and hair technician based in South Bopal, Ahmedabad.
           </p>
-          <p class="text-espresso/85 leading-relaxed text-base">
-            Whether you envision a dewy <strong class="text-noir font-semibold">Korean Glass Skin</strong> engagement look, a timeless <strong class="text-noir font-semibold">HD Wedding</strong> transformation, or a flawless <strong class="text-noir font-semibold">Airbrush Reception</strong> finish, every detail—from real floral hairstyling to precision saree draping—is customized exclusively for you.
+
+          <p class="text-espresso/85 leading-relaxed text-sm sm:text-base">
+            With a keen eye for editorial aesthetics and an ability to connect personally with every bride, I feel privileged to craft unforgettable looks at <strong class="text-noir font-semibold gold-highlight">Khushi Makeover Bridal Studio &amp; Salon</strong>. Every face has its own natural radiance—my goal is to enhance your features so you feel confident, timeless, and effortlessly luminous.
           </p>
-          <div class="grid sm:grid-cols-2 gap-4 pt-3">
-            <div class="p-4 rounded-2xl bg-ivory border border-rosegold/30">
-              <p class="font-serif text-xl font-bold text-terracotta">100% Authentic Luxury Brands</p>
-              <p class="text-xs text-espresso/80 mt-1">Skin-safe, long-wear international formulations tailored for Indian celebrations.</p>
-            </div>
-            <div class="p-4 rounded-2xl bg-ivory border border-rosegold/30">
-              <p class="font-serif text-xl font-bold text-terracotta">Complete Head-to-Toe Care</p>
-              <p class="text-xs text-espresso/80 mt-1">Bridal makeup, O3+ &amp; Korean facials, L'Oréal hair spa, and gel/acrylic nail extensions under one roof.</p>
+
+          <p class="text-espresso/85 leading-relaxed text-sm sm:text-base">
+            Fully qualified in both hairstyling and advanced skin artistry, our studio offers everything from <strong class="text-noir font-semibold">Korean Glass Skin</strong> and <strong class="text-noir font-semibold">Waterproof Airbrush Bridal</strong> transformations to real floral bun styling, precision saree draping, and luxury pre-bridal care.
+          </p>
+
+          <!-- Recognition & Specialties Strip -->
+          <div class="pt-5 border-t border-rosegold/30">
+            <p class="text-xs tracking-[0.26em] uppercase text-terracotta font-bold mb-4">
+              Credentials &amp; Specialties
+            </p>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <div class="p-3.5 rounded-2xl bg-ivory border border-rosegold/30 text-center">
+                <p class="font-serif text-lg font-bold text-noir leading-tight">Certified</p>
+                <p class="text-[11px] text-espresso/75 mt-1">Pro Bridal &amp; Airbrush Artist</p>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-ivory border border-rosegold/30 text-center">
+                <p class="font-serif text-lg font-bold text-noir leading-tight">Korean Glass</p>
+                <p class="text-[11px] text-espresso/75 mt-1">Luminous Skin Specialist</p>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-ivory border border-rosegold/30 text-center">
+                <p class="font-serif text-lg font-bold text-noir leading-tight">Hair Couture</p>
+                <p class="text-[11px] text-espresso/75 mt-1">Real Floral &amp; Bridal Styling</p>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-ivory border border-rosegold/30 text-center">
+                <p class="font-serif text-lg font-bold text-noir leading-tight">Luxury Kit</p>
+                <p class="text-[11px] text-espresso/75 mt-1">100% International Brands</p>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
-
+    
     <!-- BRIDAL, PRE-FUNCTION & SIDER PACKAGES -->
     <section id="bridal" class="py-20 bg-noir text-ivory">
       <div class="max-w-7xl mx-auto px-4 sm:px-6">
