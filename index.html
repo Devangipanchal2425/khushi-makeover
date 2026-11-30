@@ -958,7 +958,7 @@
     </div>
   </div>
 
-  <script>
+<script>
     const WHATSAPP_NUMBER = '919870085600';
 
     /* =========================================================
@@ -984,6 +984,7 @@
 
     function renderMosaicGallery() {
       const container = document.getElementById('mosaic-gallery');
+      if (!container) return;
       container.innerHTML = bridalLooks.map((look, idx) => `
         <button type="button" onclick="openLightbox(${idx})" class="tile-${idx + 1} group relative rounded-2xl overflow-hidden bg-velvet shadow-md border border-rosegold/25 focus:outline-none focus:ring-2 focus:ring-terracotta text-left">
           <img src="${look.src}" onerror="this.onerror=null;this.src='${look.fallback}';" alt="${look.title}" loading="lazy" class="w-full h-full object-cover object-[center_20%] group-hover:scale-105 transition duration-500" />
@@ -1055,14 +1056,14 @@
 
     document.addEventListener('keydown', (e) => {
       const lb = document.getElementById('lightbox');
-      if (lb.classList.contains('hidden')) return;
+      if (!lb || lb.classList.contains('hidden')) return;
       if (e.key === 'Escape') closeLightbox();
       if (e.key === 'ArrowRight') navigateLightbox(1);
       if (e.key === 'ArrowLeft') navigateLightbox(-1);
     });
 
     /* =========================================================
-       COMPLETE SALON RATE CARD DATA
+       COMPLETE SALON RATE CARD DATA (12 CARDS)
     ========================================================= */
     const salonCatalog = [
       {
@@ -1228,9 +1229,11 @@
       renderSalonMenu();
     }
 
-function renderSalonMenu() {
+    function renderSalonMenu() {
       const q = (document.getElementById('salon-search').value || '').toLowerCase().trim();
       const grid = document.getElementById('salon-grid');
+      if (!grid) return;
+
       const filtered = salonCatalog.filter(group => {
         if (activeSalonCat !== 'all' && group.category !== activeSalonCat) return false;
         if (!q) return true;
@@ -1262,13 +1265,6 @@ function renderSalonMenu() {
               <svg class="w-4 h-4 shrink-0" viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C8.82 3 3 8.82 3 16c0 2.46.69 4.76 1.88 6.72L3.1 29.1l6.56-1.72A12.93 12.93 0 0016 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm5.82 15.68c-.32-.16-1.89-.93-2.18-1.04-.29-.11-.5-.16-.72.16-.21.32-.83 1.04-1.01 1.25-.19.22-.38.24-.7.08-.32-.16-1.35-.5-2.57-1.58-.95-.85-1.59-1.9-1.78-2.22-.18-.32-.02-.49.14-.65.15-.15.32-.37.48-.56.16-.19.21-.32.32-.53.11-.22.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.11 1.09-1.11 2.66 0 1.57 1.14 3.09 1.3 3.3.16.22 2.24 3.42 5.43 4.8.76.33 1.35.52 1.81.67.76.24 1.46.21 2.01.13.61-.09 1.89-.77 2.15-1.52.27-.74.27-1.38.19-1.51-.08-.14-.29-.22-.61-.38z"/></svg>
               <span>Book on WhatsApp</span>
             </a>
-          </div>
-        `;
-      }).join('');
-    }        return `
-          <div class="rounded-3xl bg-ivory border border-rosegold/30 p-6 card-hover">
-            <h3 class="font-serif text-2xl font-bold text-noir pb-3 border-b border-rosegold/30">${group.title}</h3>
-            <div class="mt-2">${itemsHtml}</div>
           </div>
         `;
       }).join('');
