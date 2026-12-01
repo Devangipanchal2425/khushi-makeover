@@ -35,7 +35,7 @@
     *, *::before, *::after {
       box-sizing: border-box;
     }
-    html, body {
+html, body {
       max-width: 100%;
       width: 100%;
       overflow-x: hidden;
@@ -43,12 +43,20 @@
       color: #181112;
       margin: 0;
       padding: 0;
+      scrollbar-width: none;       /* Firefox */
+      -ms-overflow-style: none;    /* IE and Edge */
+    }
+    html::-webkit-scrollbar,
+    body::-webkit-scrollbar {
+      display: none;               /* Chrome, Safari, Opera */
+      width: 0;
+      height: 0;
     }
     main, section, header, footer {
       max-width: 100vw;
       overflow-x: clip;
     }
-
+    
     /* Editorial Gold Highlight & Accents */
     .gold-highlight {
       background: linear-gradient(120deg, rgba(200, 141, 116, 0.22) 0%, rgba(158, 75, 59, 0.14) 100%);
